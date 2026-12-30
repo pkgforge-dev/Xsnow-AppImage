@@ -14,7 +14,7 @@ get-debloated-pkgs --add-common --prefer-nano
 
 echo "Building stable version of Xsnow..."
 echo "---------------------------------------------------------------"
-VERSION=3.9.0
+VERSION=3.9.10
 echo "$VERSION" > ~/version
 wget https://www.ratrabbit.nl/downloads/xsnow/xsnow-$VERSION.tar.gz
 tar -xvf ./xsnow-$VERSION.tar.gz
