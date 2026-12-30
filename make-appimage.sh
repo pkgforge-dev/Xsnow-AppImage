@@ -10,7 +10,7 @@ export UPINFO="gh-releases-zsync|${GITHUB_REPOSITORY%/*}|${GITHUB_REPOSITORY#*/}
 export ICON=xsnow-3.9.10/src/Pixmaps/xsnow.svg
 export DESKTOP=xsnow-3.9.10/data/xsnow.desktop
 export STARTUPWMCLASS=Xsnow
-export USE_HOST_DRIVERS_EXPERIMENTAL=1
+export USE_HOST_DRIVERS=1
 
 # Deploy dependencies
 quick-sharun ./AppDir/bin/xsnow
